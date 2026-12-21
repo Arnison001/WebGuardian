@@ -1,0 +1,6 @@
+# Keep line endings consistent between Windows and Linux contributors.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.ini text eol=lf
